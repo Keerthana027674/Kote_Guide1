@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kote Guide"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/chitradurgaBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Chitradurga Fort"
+            android:textSize="18sp"/>
+
+        <Button
+            android:id="@+id/bidarBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Bidar Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/bellaryBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Bellary Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/basavakalyanaBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Basavakalyana Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/gajendragadBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Gajendragad Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/gulbargaBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Gulbarga Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/kitturBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Kittur Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/manjarabadBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manjarabad Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/mirjanBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Mirjan Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/mudgalBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Mudgal Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/raichurBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Raichur Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/savadattiBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Savadatti Fort"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/progressBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="View Progress"
+            android:textSize="18sp"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
